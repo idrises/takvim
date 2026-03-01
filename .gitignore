@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Local databases / backups
+*.db
+*.db-shm
+*.db-wal
+*.bak
+*.bak.*
+app.db*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub/
+**/.pub-cache/
+
+# Environment / local runtime
+.env
+.env.*
+*.log
+nohup.out
+
+# Local scratch / exports / temp
+tmp_*/
+tmp/
+*.tmp
+*.csv
+*.tsv
+*.xlsx
+repo
+CODEX_CONTEXT_PATHS.md
+google_raw_vs_parsed_preview_errors.txt
+mapping_check_report.txt
+mapping_recheck_full.txt
+not_found_kitap3_local.txt
