@@ -90,3 +90,10 @@ Opsiyonel değişkenler:
 - `REMOTE_WEB_ROOT`, `REMOTE_BACKEND_APP_DIR`
 - `API_BASE_URL`, `FLUTTER_BIN`
 - `SKIP_WEB=1` veya `SKIP_BACKEND=1`
+
+## Tek Doğru Yerel Yol
+
+Karışıklık olmaması için yerel çalışma kökü:
+- Proje kökü: `/Users/idrisbeyazkilinc/Documents/New_project`
+- Eski isimli yol (`/Users/idrisbeyazkilinc/Documents/New project`) bu klasöre symlink.
+- Yerel DB: `/Users/idrisbeyazkilinc/Documents/New_project/app.db`
